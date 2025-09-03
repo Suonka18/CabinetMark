@@ -1,0 +1,2185 @@
+/* ==================================================================================================================================== */
+/* ******************** Mediaquery ********************* */
+@media(max-width:1400px){
+
+    .nav-logo a{
+        width: 300px;
+    }
+
+    .nav-links{
+        gap: 30px;
+    }
+
+    .nav-toggle{
+        gap: 35px;
+    }
+
+    /* ------------------------------------ */
+
+    .about-img{
+        padding-left: 0px;
+    }
+
+    .about-img img{
+        width: 55%;
+        height: auto;
+        object-fit: cover; 
+    }
+
+    /* ------------------------------------ */
+
+    h3{
+        font-size: 20px;
+    }
+
+    /* ------------------------------------ */
+
+    .mission_img2{
+        top: 510px;
+        left: 540px;
+        width: 300px;
+    }
+
+}
+
+/* ==================================================================================================================================== */
+/* ==================================================================================================================================== */
+
+@media(max-width:1199px){
+
+    .box-top{
+        width: 35px;
+        height: 35px;
+        right: 20px;
+        border: 2px solid rgba(16, 16, 16, 0.7);
+    }
+
+    .up-icon{
+        font-size: 20px;
+    }
+
+    /* ------------------------------------ */
+
+    .nav-logo a{
+        width: 230px;
+    }
+
+    .nav-links{
+        gap: 25px;
+    }
+
+    .nav-toggle{
+        gap: 30px;
+    }
+
+    .nav-links a , .nav-icons a{
+        font-size: 14px;
+    }
+
+    .nav-icons a .cart{
+        font-size: 14px;
+    }
+
+    /* ------------------------------------ */
+
+    .banner-row .col100 p{
+        font-size: 14px;
+    }
+
+    /* ------------------------------------ */
+
+    .about-img{
+        padding-left: 30px;
+    }
+
+    .about-img img{
+        width: 50%;
+        height: auto;
+        object-fit: cover; 
+    }
+
+    .para{
+        font-size: 14px;
+    }
+
+    /* ------------------------------------ */
+
+    h3{
+        font-size: 18px;
+    }
+
+    /* ------------------------------------ */
+
+    .mission_img1{
+        width: 510px;
+    }
+
+    .mission_img2{
+        top: 435px;
+        left: 430px;
+        width: 270px;
+    }
+
+    /* ------------------------------------ */
+    
+    .subscribe-form {
+        width: 100%;
+        height: auto;
+    }
+
+    .subscribe-form input[type="email"]{
+        width: 100%;
+        font-size: 14px;
+        padding: 12px 15px;
+    }
+
+    .subscribe-form input[type="email"]::placeholder {
+        font-size: 14px; 
+    }
+
+    .subscribe-form input[type="submit"] {
+        padding: 12px 15px;
+        font-size: 14px;
+        width: 130px;
+        height: 40px;
+        margin-bottom: 10px;
+    }
+}
+
+/* ==================================================================================================================================== */
+/* ==================================================================================================================================== */
+
+@media(max-width:1024px){
+
+    .col25{
+        max-width: 50%;
+        flex: 0 0 50%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    /* ------------------------------------ */
+
+    .box-top{
+        width: 35px;
+        height: 35px;
+        right: 10px;
+        border: 2px solid rgba(16, 16, 16, 0.7);
+    }
+
+    .up-icon{
+        font-size: 20px;
+    }
+
+    /* ------------------------------------ */
+
+    .nav-logo a{
+        width: 230px;
+    }
+
+    .nav-links{
+        gap: 20px;
+    }
+
+    .nav-toggle{
+        gap: 30px;
+    }
+
+    .nav-links a , .nav-icons a{
+        font-size: 14px;
+    }
+
+    .nav-icons a .cart{
+        font-size: 14px;
+    }
+
+    /* ------------------------------------ */
+
+    .banner-row .col100 p{
+        font-size: 14px;
+    }
+
+    /* ------------------------------------ */
+
+    .about-img{
+        padding-left: 20px;
+    }
+
+    .about-img img{
+        width: 50%;
+        height: auto;
+        object-fit: cover; 
+    }
+
+    .para{
+        font-size: 14px;
+    }
+
+    /* ------------------------------------ */
+
+    .footer-heading {
+        font-size: 18px; 
+        margin: 10px 0;
+    }
+
+    .footer-heading::after {
+        bottom: -10px;
+    }
+
+    .footer-para {
+        font-size: 14px;
+    }
+
+    .f-links ul li{
+        font-size: 14px;
+    }
+
+    .subscribe-form {
+        width: 100%;
+        height: auto;
+    }
+
+    .subscribe-form input[type="email"]{
+        width: 100%;
+        font-size: 14px;
+        padding: 12px 15px;
+    }
+
+    .subscribe-form input[type="email"]::placeholder {
+        font-size: 14px; 
+    }
+
+    .subscribe-form input[type="submit"] {
+        padding: 12px 15px;
+        font-size: 14px;
+        width: 130px;
+        height: 40px;
+        margin-bottom: 10px;
+    }
+
+    .last-text {
+        font-size: 14px; 
+    }
+
+}
+
+/* ==================================================================================================================================== */
+/* ==================================================================================================================================== */
+
+@media(max-width:991px){
+
+    .col40{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col20{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col50{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col60{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col25{
+        max-width: 50%;
+        flex: 0 0 50%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    /* ------------------------------------ */
+
+    .box-top{
+        width: 35px;
+        height: 35px;
+        right: 5px;
+        border: 2px solid rgba(16, 16, 16, 0.7);
+    }
+
+    .up-icon{
+        font-size: 20px;
+    }
+
+    /* ------------------------------------ */
+
+     .toggle-bar{
+        display: block !important;
+        right: 3%;
+        top: 20%;
+    }
+
+    /* ------------------------------------ */
+
+    /* Navbar */
+
+    .main-header{
+        top: 70px;
+    }
+
+    .nav-logo a{
+        width: 230px;
+    }
+
+    .nav-toggle{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        width: 100%;
+        position: absolute;
+        left: -100%;
+        top: -40%;
+        background-color: black;
+        gap: 25px;
+        transition: 500ms;
+    }
+
+    .menu{
+        left: 0%;
+        top: -40%;
+        transition: 500ms;
+    }
+
+    .fa-xmark{
+        color: #CE4A3D;
+    }
+
+    .nav-links{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .nav-links a{
+        font-size: 14px;
+        padding: 5px 0;
+    }
+
+    .nav-links li a.dot-hov:hover::after{
+        color: green;
+    }
+
+    .nav-links li a:hover{
+        color: #CE4A3D;
+    }
+
+    .nav-divider{
+        display: none;
+    }
+
+    .nav-icons{
+        flex-direction: column;
+        gap: 25px;
+    }
+   
+    .nav-icons a{
+        font-size: 14px;
+        color: #fff;
+        padding: 5px 0;
+    }
+
+    .nav-icons a:hover{
+        color: #CE4A3D;
+    }
+
+    .nav-icons a .cart{
+        font-size: 14px;
+    }
+    .nav-icons .cart:hover{
+        color: #CE4A3D;
+    }
+
+    /* ------------------------------------ */
+
+    .banner-row .col100 h1{
+        font-size: 50px;
+    }
+
+    /* ------------------------------------ */
+
+    .about-us{
+        padding: 50px 0;
+    }
+
+    .about-img{
+        padding-left: 0;
+        margin-top: 40px;
+    } 
+
+    .para{
+        font-size: 14px;
+    }
+
+    /* ------------------------------------ */
+
+    .advantages{
+        padding: 50px 0;
+        text-align: center;
+    }
+
+    .adv-box img{
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        margin-bottom: 10px;
+    }
+
+    h3{
+        font-size: 18px;
+    }
+
+    .main-heading{
+        font-size: 30px;
+    }
+
+    /* ------------------------------------ */
+
+    .mission{
+        padding: 50px 0;
+    }
+
+    .mission-img{
+        padding: 0;
+        margin-bottom: 100px;
+    }
+
+    .mission_img2{
+        top: 80%;
+        left: 50%;
+    }
+
+    /* ------------------------------------ */
+
+    .footer{
+        text-align: center;
+    }
+
+    .footer-upper{
+        padding: 50px 0;
+    }
+
+    .footer-bottom{
+        padding: 20px 0;
+    }
+
+    .foot-row-up{
+        flex-direction: column; 
+        gap: 25px; 
+        align-items: center;
+        text-align: center;
+    } 
+
+    .f-links ul li{
+        padding: 5px 0;
+    }
+
+    .footer-heading {
+        font-size: 18px; 
+        margin: 10px 0;
+    }
+
+    .footer-heading::after {
+        bottom: -10px;
+    }
+
+    .footer-para {
+        font-size: 14px;
+        padding-right: 0;
+    }
+
+    .subscribe-form {
+        width: 100%;
+        height: auto;
+    }
+
+    .subscribe-form input[type="email"]{
+        width: 100%;
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+
+    .subscribe-form input[type="email"]::placeholder {
+        font-size: 14px; 
+    }
+
+    .subscribe-form input[type="submit"] {
+        align-self: center; 
+        padding: 10px 15px;
+        font-size: 14px;
+        width: 130px;
+        height: 40px;
+        margin-bottom: 10px;
+    }
+
+    .f-links ul li {
+        font-size: 14px;
+        line-height: 2; 
+    }
+
+    .f-social ul{
+        justify-content: space-between;
+        gap: 10px;
+        padding: 20px 0;
+    }
+
+    .f-social a {
+        font-size: 14px; 
+    }
+
+    .footer-heading::after {
+        left: 50%;
+        transform: translate(-50%,-50%);
+    }
+
+    .last-text {
+        font-size: 14px;  
+        line-height: 1.6;
+    }
+
+}
+
+/* ==================================================================================================================================== */
+/* ==================================================================================================================================== */
+
+@media(max-width:767px){
+
+    .col40{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col20{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col50{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col60{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col25{
+        max-width: 50%;
+        flex: 0 0 50%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    /* ------------------------------------ */
+
+    .box-top{
+        width: 35px;
+        height: 35px;
+        right: 5px;
+        border: 2px solid rgba(16, 16, 16, 0.7);
+    }
+
+    .up-icon{
+        font-size: 20px;
+    }
+
+    /* ------------------------------------ */
+
+    .toggle-bar{
+        display: block !important;
+        right: 3%;
+        top: 20%;
+    }
+
+    /* ----------------------------------- */
+
+    .sub-header-para{
+        font-size: 12px;
+    }
+
+    /* ------------------------------------ */
+
+    /* Navbar */
+
+    .main-header{
+        top: 70px;
+    }
+
+    .nav-logo a{
+        width: 180px;
+    }
+
+    .nav-toggle{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        width: 100%;
+        position: absolute;
+        left: -100%;
+        top: -40%;
+        background-color: black;
+        gap: 25px;
+        transition: 500ms;
+    }
+
+    .menu{
+        left: 0%;
+        top: -40%;
+        transition: 500ms;
+    }
+
+    .fa-xmark{
+        color: #CE4A3D;
+    }
+
+    .nav-links{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .nav-links a{
+        font-size: 14px;
+        padding: 5px 0;
+    }
+
+    .nav-links li a.dot-hov:hover::after{
+        color: green;
+    }
+
+    .nav-links li a:hover{
+        color: #CE4A3D;
+    }
+
+    .nav-divider{
+        display: none;
+    }
+
+    .nav-icons{
+        flex-direction: column;
+        gap: 25px;
+    }
+   
+    .nav-icons a{
+        font-size: 14px;
+        color: #fff;
+        padding: 5px 0;
+    }
+
+    .nav-icons a:hover{
+        color: #CE4A3D;
+    }
+
+    .nav-icons a .cart{
+        font-size: 14px;
+    }
+    .nav-icons .cart:hover{
+        color: #CE4A3D;
+    }
+
+    /* ------------------------------------ */
+
+   .banner{
+        background-size: cover;
+        min-height: 700px;
+    }
+
+    .row {
+        flex-direction: column;  
+        margin: 0;
+    }
+
+    .banner-row{
+        padding: 20px;
+    }
+
+    .banner-row .col100 h1{
+        font-size: 45px;
+    }
+
+    .banner-row .col100 p{
+        font-size: 14px;
+    }
+
+    .banner-row .col100 .btn{
+        padding: 14px 30px;
+        font-size: 14px;
+    }
+
+    /* ------------------------------------ */
+
+    .about-us{
+        padding: 50px 0;
+    }
+
+    .about-img{
+        padding-left: 0;
+        margin-top: 40px;
+    }
+
+    .para{
+        font-size: 14px;
+    }
+
+    /* ------------------------------------ */
+
+    .advantages{
+        padding: 50px 0;
+        text-align: center;
+    }
+
+    .adv-box img{
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        margin-bottom: 10px;
+    }
+
+    h3{
+        font-size: 18px;
+    }
+
+    .sub-heading{
+        font-size: 14px;
+    }
+
+    .main-heading{
+        font-size: 24px;
+    }
+
+    /* ------------------------------------ */
+    .mission{
+        padding: 50px 0;
+    }
+
+    .mission-img{
+        padding: 0;
+        margin-bottom: 100px;
+    }
+
+    .mission_img2{
+        top: 80%;
+        left: 50%;
+    }
+
+    /* ------------------------------------ */
+
+    .footer{
+        text-align: center;
+    }
+
+    .footer-upper{
+        padding: 50px 0;
+    }
+
+    .footer-bottom{
+        padding: 20px 0;
+    }
+
+    .foot-row-up{
+        flex-direction: column; 
+        gap: 25px; 
+        align-items: center;
+        text-align: center;
+    } 
+
+    .f-links ul li{
+        padding: 5px 0;
+    }
+
+    .footer-heading {
+        font-size: 18px; 
+        margin: 10px 0;
+    }
+
+    .footer-heading::after {
+        bottom: -10px;
+    }
+
+    .footer-para {
+        font-size: 14px;
+        padding-right: 0;
+    }
+
+    .subscribe-form {
+        width: 100%;
+        height: auto;
+    }
+
+    .subscribe-form input[type="email"]{
+        width: 100%;
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+
+    .subscribe-form input[type="email"]::placeholder {
+        font-size: 14px; 
+    }
+
+    .subscribe-form input[type="submit"] {
+        align-self: center; 
+        padding: 10px 15px;
+        font-size: 14px;
+        width: 130px;
+        height: 40px;
+        margin-bottom: 10px;
+    }
+
+    .f-links ul li {
+        font-size: 14px;
+        line-height: 2; 
+    }
+
+    .f-social ul{
+        justify-content: space-between;
+        gap: 10px;
+        padding: 20px 0;
+    }
+
+    .f-social a {
+        font-size: 14px; 
+    }
+
+    .footer-heading::after {
+        left: 50%;
+        transform: translate(-50%,-50%);
+    }
+
+    .last-text {
+        font-size: 14px;  
+        line-height: 1.6;
+    }
+
+}
+
+/* ==================================================================================================================================== */
+/* ==================================================================================================================================== */
+
+@media(max-width:575px){
+
+    .col40{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col20{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col50{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+    }
+
+    .col60{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col25{
+        max-width: 50%;
+        flex: 0 0 50%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    /* ------------------------------------ */
+
+    .box-top{
+        width: 35px;
+        height: 35px;
+        right: 5px;
+        border: 2px solid rgba(16, 16, 16, 0.7);
+    }
+
+    .up-icon{
+        font-size: 20px;
+    }
+
+    /* ------------------------------------ */
+
+    .toggle-bar{
+        display: block !important;
+        right: 3%;
+        top: 20%;
+    }
+
+    /* ----------------------------------- */
+
+    .sub-header-para{
+        font-size: 10px;
+    }
+
+    /* ------------------------------------ */
+
+    /* Navbar */
+
+    .main-header{
+        top: 70px;
+    }
+
+    .nav-logo a{
+        width: 180px;
+    }
+
+    .nav-toggle{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        width: 100%;
+        position: absolute;
+        left: -100%;
+        top: -40%;
+        background-color: black;
+        gap: 25px;
+        transition: 500ms;
+    }
+
+    .menu{
+        left: 0%;
+        top: -40%;
+        transition: 500ms;
+    }
+
+    .fa-xmark{
+        color: #CE4A3D;
+    }
+
+    .nav-links{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .nav-links a{
+        font-size: 12px;
+        padding: 5px 0;
+    }
+
+    .nav-links li a.dot-hov:hover::after{
+        color: green;
+    }
+
+    .nav-links li a:hover{
+        color: #CE4A3D;
+    }
+
+    .nav-divider{
+        display: none;
+    }
+
+    .nav-icons{
+        flex-direction: column;
+        gap: 25px;
+    }
+   
+    .nav-icons a{
+        font-size: 12px;
+        color: #fff;
+        padding: 5px 0;
+    }
+
+    .nav-icons a:hover{
+        color: #CE4A3D;
+    }
+
+    .nav-icons a .cart{
+        font-size: 12px;
+    }
+    .nav-icons .cart:hover{
+        color: #CE4A3D;
+    }
+
+    /* ------------------------------------ */
+
+   .banner{
+        background-size: cover;
+        min-height: 700px;
+    }
+
+    .row {
+        flex-direction: column;  
+        margin: 0;
+    }
+
+    .banner-row{
+        padding: 20px;
+    }
+
+    .banner-row .col100 h1{
+        font-size: 45px;
+    }
+
+    .banner-row .col100 p{
+        font-size: 12px;
+    }
+
+    .banner-row .col100 .btn{
+        padding: 14px 30px;
+        font-size: 12px;
+    }
+
+    /* ------------------------------------ */
+
+    .about-us{
+        padding: 50px 0;
+    }
+
+    .about-img{
+        padding-left: 0;
+        margin-top: 40px;
+    }
+
+    .para{
+        font-size: 12px;
+    }
+
+    /* ------------------------------------ */
+
+    .advantages{
+        padding: 50px 0;
+        text-align: center;
+    }
+
+    .adv-box img{
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        margin-bottom: 10px;
+    }
+
+    h3{
+        font-size: 16px;
+    }
+
+    .sub-heading{
+        font-size: 14px;
+    }
+
+    .main-heading{
+        font-size: 24px;
+    }
+
+    /* ------------------------------------ */
+
+    .mission{
+        padding: 50px 0;
+    }
+
+    .mission-img{
+        padding: 0;
+        margin-bottom: 100px;
+    }
+
+    .mission_img2{
+        top: 80%;
+        left: 50%;
+    }
+
+    /* ------------------------------------ */
+
+    .footer{
+        text-align: center;
+    }
+
+    .footer-upper{
+        padding: 50px 0;
+    }
+
+    .footer-bottom{
+        padding: 20px 0;
+    }
+
+    .foot-row-up{
+        flex-direction: column; 
+        gap: 25px; 
+        align-items: center;
+        text-align: center;
+    } 
+
+    .f-links ul li{
+        padding: 5px 0;
+    }
+
+    .footer-heading {
+        font-size: 18px; 
+        margin: 10px 0;
+    }
+
+    .footer-heading::after {
+        bottom: -10px;
+    }
+
+    .footer-para {
+        font-size: 14px;
+        padding-right: 0;
+    }
+
+    .subscribe-form {
+        width: 100%;
+        height: auto;
+    }
+
+    .subscribe-form input[type="email"]{
+        width: 100%;
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+
+    .subscribe-form input[type="email"]::placeholder {
+        font-size: 14px; 
+    }
+
+    .subscribe-form input[type="submit"] {
+        align-self: center; 
+        padding: 10px 15px;
+        font-size: 14px;
+        width: 130px;
+        height: 40px;
+        margin-bottom: 10px;
+    }
+
+    .f-links ul li {
+        font-size: 14px;
+        line-height: 2; 
+    }
+
+    .f-social ul{
+        justify-content: space-between;
+        gap: 10px;
+        padding: 20px 0;
+    }
+
+    .f-social a {
+        font-size: 14px; 
+    }
+
+    .footer-heading::after {
+        left: 50%;
+        transform: translate(-50%,-50%);
+    }
+
+    .last-text {
+        font-size: 14px;  
+        line-height: 1.6;
+    }
+
+}
+
+/* ==================================================================================================================================== */
+/* ==================================================================================================================================== */
+
+@media(max-width:480px){
+
+    /* ------------------------------------ */
+
+    .col40{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col20{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col50{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col60{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col25{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    /* ------------------------------------ */
+
+    .box-top{
+        width: 35px;
+        height: 35px;
+        right: 5px;
+        border: 2px solid rgba(16, 16, 16, 0.7);
+    }
+
+    .up-icon{
+        font-size: 20px;
+    }
+
+    /* ------------------------------------ */
+
+    .toggle-bar{
+        display: block !important;
+        right: 3%;
+        top: 20%;
+    }
+
+    /* ----------------------------------- */
+
+    .sub-header-para{
+        font-size: 10px;
+    }
+
+    /* ------------------------------------ */
+
+    /* Navbar */
+
+    .main-header{
+        top: 70px;
+    }
+
+    .nav-logo a{
+        width: 180px;
+    }
+
+    .nav-toggle{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        width: 100%;
+        position: absolute;
+        left: -100%;
+        top: -40%;
+        background-color: black;
+        gap: 25px;
+        transition: 500ms;
+    }
+
+    .menu{
+        left: 0%;
+        top: -40%;
+        transition: 500ms;
+    }
+
+    .fa-xmark{
+        color: #CE4A3D;
+    }
+
+    .nav-links{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .nav-links a{
+        font-size: 12px;
+        padding: 5px 0;
+    }
+
+    .nav-links li a.dot-hov:hover::after{
+        color: green;
+    }
+
+    .nav-links li a:hover{
+        color: #CE4A3D;
+    }
+
+    .nav-divider{
+        display: none;
+    }
+
+    .nav-icons{
+        flex-direction: column;
+        gap: 25px;
+    }
+   
+    .nav-icons a{
+        font-size: 12px;
+        color: #fff;
+        padding: 5px 0;
+    }
+
+    .nav-icons a:hover{
+        color: #CE4A3D;
+    }
+
+    .nav-icons a .cart{
+        font-size: 12px;
+    }
+    .nav-icons .cart:hover{
+        color: #CE4A3D;
+    }
+
+    /* ------------------------------------ */
+
+    .banner{
+        background-size: cover;
+        min-height: 650px;
+    }
+
+    .banner .row {
+        flex-direction: column;  
+        margin: 0;
+    }
+
+    .banner-row{
+        padding: 20px 20px;
+        top: 55%;
+    }
+
+    .banner-row .col100 h1{
+        font-size: 35px;
+    }
+
+    .banner-row .col100 p{
+        font-size: 12px;
+    }
+
+    .banner-row .col100 .btn{
+        padding: 10px 30px;
+        font-size: 12px;
+    }
+    
+    /* ------------------------------------ */
+
+    .about-us{
+        padding: 50px 0;
+    }
+
+    .about-img{
+        padding-left: 0;
+        margin-top: 40px;
+    }
+
+    .para{
+        font-size: 12px;
+    }
+
+    /* ------------------------------------ */
+
+    .advantages{
+        padding: 50px 0;
+        text-align: center;
+    }
+
+    .adv-box img{
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        margin-bottom: 10px;
+    }
+
+    h3{
+        font-size: 18px;
+    }
+
+    .sub-heading{
+        font-size: 14px;
+    }
+
+    .main-heading{
+        font-size: 24px;
+    }
+
+    /* ------------------------------------ */
+
+    .mission{
+        padding: 50px 0;
+    }
+
+    .mission-img{
+        padding: 0;
+        margin-bottom: 100px;
+    }
+
+    .mission_img2{
+        top: 80%;
+        left: 50%;
+    }
+
+    /* ------------------------------------ */
+
+    .footer{
+        text-align: center;
+    }
+
+    .footer-upper{
+        padding: 50px 0;
+    }
+
+    .footer-bottom{
+        padding: 20px 0;
+    }
+
+    .foot-row-up{
+        flex-direction: column; 
+        gap: 25px; 
+        align-items: center;
+        text-align: center;
+    } 
+
+    .f-links ul li{
+        padding: 5px 0;
+    }
+
+    .footer-heading {
+        font-size: 18px; 
+        margin: 10px 0;
+    }
+
+    .footer-heading::after {
+        bottom: -10px;
+    }
+
+    .footer-para {
+        font-size: 14px;
+        padding-right: 0;
+    }
+
+    .subscribe-form {
+        width: 100%;
+        height: auto;
+    }
+
+    .subscribe-form input[type="email"]{
+        width: 100%;
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+
+    .subscribe-form input[type="email"]::placeholder {
+        font-size: 14px; 
+    }
+
+    .subscribe-form input[type="submit"] {
+        align-self: center; 
+        padding: 10px 15px;
+        font-size: 14px;
+        width: 130px;
+        height: 40px;
+        margin-bottom: 10px;
+    }
+
+    .f-links ul li {
+        font-size: 14px;
+        line-height: 2; 
+    }
+
+    .f-social ul{
+        justify-content: space-between;
+        gap: 10px;
+        padding: 20px 0;
+    }
+
+    .f-social a {
+        font-size: 14px; 
+    }
+
+    .footer-heading::after {
+        left: 50%;
+        transform: translate(-50%,-50%);
+    }
+
+    .last-text {
+        font-size: 14px;  
+        line-height: 1.6;
+    }
+
+}
+
+/* ==================================================================================================================================== */
+/* ==================================================================================================================================== */
+
+@media(max-width:375px){
+
+    .col40{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col20{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col50{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col60{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .col25{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    /* ------------------------------------ */
+
+    .box-top{
+        width: 35px;
+        height: 35px;
+        right: 5px;
+        border: 2px solid rgba(16, 16, 16, 0.7);
+    }
+
+    .up-icon{
+        font-size: 20px;
+    }
+
+    /* ------------------------------------ */
+
+    .toggle-bar{
+        display: block !important;
+        right: 3%;
+        top: 20%;
+    }
+
+    /* ----------------------------------- */
+
+    .sub-header-para{
+        font-size: 10px;
+    }
+
+    /* ------------------------------------ */
+
+    /* Navbar */
+
+    .main-header{
+        top: 70px;
+    }
+
+    .nav-logo a{
+        width: 150px;
+    }
+
+    .nav-toggle{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        width: 100%;
+        position: absolute;
+        left: -100%;
+        top: -40%;
+        background-color: black;
+        gap: 25px;
+        transition: 500ms;
+    }
+
+    .menu{
+        left: 0%;
+        top: -40%;
+        transition: 500ms;
+    }
+
+    .fa-xmark{
+        color: #CE4A3D;
+    }
+
+    .nav-links{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .nav-links a{
+        font-size: 12px;
+        padding: 5px 0;
+    }
+
+    .nav-links li a.dot-hov:hover::after{
+        color: green;
+    }
+
+    .nav-links li a:hover{
+        color: #CE4A3D;
+    }
+
+    .nav-divider{
+        display: none;
+    }
+
+    .nav-icons{
+        flex-direction: column;
+        gap: 25px;
+    }
+   
+    .nav-icons a{
+        font-size: 12px;
+        color: #fff;
+        padding: 5px 0;
+    }
+
+    .nav-icons a:hover{
+        color: #CE4A3D;
+    }
+
+    .nav-icons a .cart{
+        font-size: 12px;
+    }
+    .nav-icons .cart:hover{
+        color: #CE4A3D;
+    }
+
+    /* ------------------------------------ */
+
+    .banner{
+        background-size: cover;
+        min-height: 600px;
+    }
+
+    .banner .row {
+        flex-direction: column;  
+        margin: 0;
+    }
+
+    .banner-row{
+        padding: 10px 10px;
+        top: 48%;
+    }
+
+    .banner-row .col100 h1{
+        font-size: 30px;
+    }
+
+    .banner-row .col100 p{
+        font-size: 12px;
+    }
+
+    .banner-row .col100 .btn{
+        padding: 10px 30px;
+        font-size: 12px;
+    }
+    
+    /* ------------------------------------ */
+
+    .about-us{
+        padding: 50px 0;
+    }
+
+    .about-img{
+        padding-left: 0;
+        margin-top: 40px;
+    }
+
+    .para{
+        font-size: 12px;
+    }
+
+    /* ------------------------------------ */
+
+    .advantages{
+        padding: 50px 0;
+        text-align: center;
+    }
+
+    .adv-box img{
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        margin-bottom: 10px;
+    }
+
+    h3{
+        font-size: 18px;
+    }
+
+    .sub-heading{
+        font-size: 14px;
+    }
+
+    .main-heading{
+        font-size: 24px;
+    }
+
+     /* ------------------------------------ */
+
+    .mission{
+        padding: 50px 0;
+    }
+
+    .mission-img{
+        padding: 0;
+        margin-bottom: 100px;
+    }
+
+    .mission_img2{
+        top: 80%;
+        left: 50%;
+        width: 200px;
+    }
+
+    /* ------------------------------------ */
+
+    .footer{
+        text-align: center;
+    }
+
+    .footer-upper{
+        padding: 50px 0;
+    }
+
+    .footer-bottom{
+        padding: 20px 0;
+    }
+
+    .foot-row-up{
+        flex-direction: column; 
+        gap: 25px; 
+        align-items: center;
+        text-align: center;
+    } 
+
+    .f-links ul li{
+        padding: 5px 0;
+    }
+
+    .footer-heading {
+        font-size: 18px; 
+        margin: 10px 0;
+    }
+
+    .footer-heading::after {
+        bottom: -10px;
+    }
+
+    .footer-para {
+        font-size: 12px;
+        padding-right: 0;
+    }
+
+    .subscribe-form {
+        width: 100%;
+        height: auto;
+    }
+
+    .subscribe-form input[type="email"]{
+        width: 100%;
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+
+    .subscribe-form input[type="email"]::placeholder {
+        font-size: 12px; 
+    }
+
+    .subscribe-form input[type="submit"] {
+        align-self: center; 
+        padding: 10px 15px;
+        font-size: 12px;
+        width: 130px;
+        height: 40px;
+        margin-bottom: 10px;
+    }
+
+    .f-links ul li {
+        font-size: 12px;
+        line-height: 2; 
+    }
+
+    .f-social ul{
+        justify-content: space-between;
+        gap: 10px;
+        padding: 20px 0;
+    }
+
+    .f-social a {
+        font-size: 12px; 
+    }
+
+    .footer-heading::after {
+        left: 50%;
+        transform: translate(-50%,-50%);
+    }
+
+    .last-text {
+        font-size: 12px;  
+        line-height: 1.6;
+    }
+    
+}
+
+/* ==================================================================================================================================== */
+/* ==================================================================================================================================== */
+
+@media(max-width:320px){
+
+    .col40{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+    }
+
+    .col20{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+    }
+
+    .col50{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+    }
+
+    .col60{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+    }
+
+    .col25{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    /* ------------------------------------ */
+
+    .box-top{
+        width: 35px;
+        height: 35px;
+        right: 5px;
+        border: 2px solid rgba(16, 16, 16, 0.7);
+    }
+
+    .up-icon{
+        font-size: 20px;
+    }
+
+    /* ------------------------------------ */
+
+    .toggle-bar{
+        display: block !important;
+        right: 3%;
+        top: 20%;
+    }
+
+    /* ----------------------------------- */
+
+    .sub-header-para{
+        font-size: 10px;
+    }
+
+    /* ------------------------------------ */
+
+    /* Navbar */
+
+    .main-header{
+        top: 70px;
+    }
+
+    .nav-logo a{
+        width: 150px;
+    }
+
+    .nav-toggle{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        width: 100%;
+        position: absolute;
+        left: -100%;
+        top: -40%;
+        background-color: black;
+        gap: 25px;
+        transition: 500ms;
+    }
+
+    .menu{
+        left: 0%;
+        top: -40%;
+        transition: 500ms;
+    }
+
+    .fa-xmark{
+        color: #CE4A3D;
+    }
+
+    .nav-links{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .nav-links a{
+        font-size: 12px;
+        padding: 5px 0;
+    }
+
+    .nav-links li a.dot-hov:hover::after{
+        color: green;
+    }
+
+    .nav-links li a:hover{
+        color: #CE4A3D;
+    }
+
+    .nav-divider{
+        display: none;
+    }
+
+    .nav-icons{
+        flex-direction: column;
+        gap: 25px;
+    }
+   
+    .nav-icons a{
+        font-size: 12px;
+        color: #fff;
+        padding: 5px 0;
+    }
+
+    .nav-icons a:hover{
+        color: #CE4A3D;
+    }
+
+    .nav-icons a .cart{
+        font-size: 12px;
+    }
+    .nav-icons .cart:hover{
+        color: #CE4A3D;
+    }
+
+    /* ------------------------------------ */
+
+    .banner{
+        background-size: cover;
+        min-height: 600px;
+    }
+
+    .banner .row {
+        flex-direction: column;  
+        margin: 0;
+    }
+
+    .banner-row{
+        padding: 10px 10px;
+        top: 48%;
+    }
+
+    .banner-row .col100 h1{
+        font-size: 30px;
+    }
+
+    .banner-row .col100 p{
+        font-size: 12px;
+    }
+
+    .banner-row .col100 .btn{
+        padding: 10px 30px;
+        font-size: 12px;
+    }
+    
+    /* ------------------------------------ */
+
+    .about-us{
+        padding: 20px 0;
+    }
+
+    .about-img{
+        padding-left: 0;
+        gap: 10px;
+    }
+
+    .about-img img{
+        width: 50%;
+        height: auto;
+        object-fit: cover; 
+    }
+
+    .para{
+        font-size: 12px;
+    }
+
+    /* ------------------------------------ */
+
+    .advantages{
+        padding: 20px 0;
+    }
+
+    .advantages .col25{
+        max-width: 100%;
+        flex: 0 0 100%;
+        padding: 0 15px;
+    }
+
+    .adv-box img{
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        margin-bottom: 10px;
+    }
+
+    h3{
+        font-size: 18px;
+    }
+
+    .sub-heading{
+        font-size: 14px;
+    }
+
+    .main-heading{
+        font-size: 24px;
+    }
+
+    /* ------------------------------------ */
+
+    .mission{
+        padding: 50px 0;
+    }
+
+    .mission-img{
+        padding: 0;
+        margin-bottom: 100px;
+    }
+
+    .mission_img2{
+        top: 80%;
+        left: 50%;
+        width: 200px;
+    }
+
+    /* ------------------------------------ */
+
+    .footer{
+        text-align: center;
+    }
+
+    .footer-upper{
+        padding: 50px 0;
+    }
+
+    .footer-bottom{
+        padding: 20px 0;
+    }
+
+    .foot-row-up{
+        flex-direction: column; 
+        gap: 25px; 
+        align-items: center;
+        text-align: center;
+    } 
+
+    .f-links ul li{
+        padding: 5px 0;
+    }
+
+    .footer-heading {
+        font-size: 18px; 
+        margin: 10px 0;
+    }
+
+    .footer-heading::after {
+        bottom: -10px;
+    }
+
+    .footer-para {
+        font-size: 12px;
+        padding-right: 0;
+    }
+
+    .subscribe-form {
+        width: 100%;
+        height: auto;
+    }
+
+    .subscribe-form input[type="email"]{
+        width: 100%;
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+
+    .subscribe-form input[type="email"]::placeholder {
+        font-size: 12px; 
+    }
+
+    .subscribe-form input[type="submit"] {
+        align-self: center; 
+        padding: 10px 15px;
+        font-size: 12px;
+        width: 130px;
+        height: 40px;
+        margin-bottom: 10px;
+    }
+
+    .f-links ul li {
+        font-size: 12px;
+        line-height: 2; 
+    }
+
+    .f-social ul{
+        justify-content: space-between;
+        gap: 10px;
+        padding: 20px 0;
+    }
+
+    .f-social a {
+        font-size: 12px; 
+    }
+
+    .footer-heading::after {
+        left: 50%;
+        transform: translate(-50%,-50%);
+    }
+
+    .last-text {
+        font-size: 12px;  
+        line-height: 1.6;
+    }
+
+}
+
+
+/* ==================================================================================================================================== */
+/* ==================================================================================================================================== */
